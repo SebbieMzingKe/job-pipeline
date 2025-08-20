@@ -6,8 +6,7 @@ import { CronService } from './cron.service';
 import { WhatsAppModule } from 'src/whatsapp/whatsapp.module';
 
 @Module({
-imports: [UsersModule, JobsModule, EmailModule, WhatsAppModule],
-providers: [CronService]
+  imports: [UsersModule, JobsModule, EmailModule, WhatsAppModule],
+  providers: [CronService],
 })
-
-export class CronModule { }
+export class CronModule {}

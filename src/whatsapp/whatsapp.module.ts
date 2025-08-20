@@ -3,9 +3,8 @@ import { HttpModule } from '@nestjs/axios';
 import { WhatsAppService } from './whatsapp.service';
 
 @Module({
-    imports: [HttpModule],
-    providers: [WhatsAppService],
-    exports: [WhatsAppService],
+  imports: [HttpModule],
+  providers: [WhatsAppService],
+  exports: [WhatsAppService],
 })
-
-export class WhatsAppModule { }
+export class WhatsAppModule {}
