@@ -5,9 +5,9 @@ import { JobsService } from './job.service';
 import { JobsController } from './job.controller';
 
 @Module({
-    imports: [TypeOrmModule.forFeature([Job])],
-    providers: [JobsService],
-    controllers: [JobsController],
-    exports: [JobsService],
+  imports: [TypeOrmModule.forFeature([Job])],
+  providers: [JobsService],
+  controllers: [JobsController],
+  exports: [JobsService],
 })
-export class JobsModule { }
+export class JobsModule {}

@@ -5,15 +5,15 @@ import type { CreateJobDto } from './job.service';
 
 @Controller('jobs')
 export class JobsController {
-    constructor(private readonly jobsService: JobsService) { }
+  constructor(private readonly jobsService: JobsService) {}
 
-    @Post()
-    async create(@Body() createJobDto: CreateJobDto): Promise<Job> {
-        return await this.jobsService.create(createJobDto);
-    }
+  @Post()
+  async create(@Body() createJobDto: CreateJobDto): Promise<Job> {
+    return await this.jobsService.create(createJobDto);
+  }
 
-    @Get()
-    async findAll(): Promise<Job[]> {
-        return await this.jobsService.findAll();
-    }
+  @Get()
+  async findAll(): Promise<Job[]> {
+    return await this.jobsService.findAll();
+  }
 }
