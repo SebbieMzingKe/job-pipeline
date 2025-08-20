@@ -6,7 +6,7 @@ import { User } from 'src/users/user.entity';
 
 @Module({
     imports: [
-        ConfigModule.forRoot({ isGlobal: true }), // ✅ make sure env is loaded globally
+        ConfigModule.forRoot({ isGlobal: true }),
         // In database.module.ts
         TypeOrmModule.forRootAsync({
             imports: [ConfigModule],
@@ -22,7 +22,6 @@ import { User } from 'src/users/user.entity';
                 synchronize: true,
                 ssl: { rejectUnauthorized: false },
                 extra: {
-                    // Force IPv4 to avoid IPv6 issues
                     family: 4,
                 },
             }),

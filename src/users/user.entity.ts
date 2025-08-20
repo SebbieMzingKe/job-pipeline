@@ -1,25 +1,34 @@
-import { Column, CreateDateColumn, Entity, PrimaryGeneratedColumn, UpdateDateColumn } from "typeorm";
+import {
+    Column,
+    CreateDateColumn,
+    Entity,
+    PrimaryGeneratedColumn,
+    UpdateDateColumn,
+} from 'typeorm';
 
 @Entity('users')
 export class User {
     @PrimaryGeneratedColumn('uuid')
-    id: string
+    id: string;
 
     @Column()
     name: string;
 
     @Column({ unique: true })
-    email: string
+    email: string;
 
     @Column()
     field: string;
+
+    @Column({ default: '', nullable: false })
+    phone: string;
 
     @Column({ default: true })
     isActive: boolean;
 
     @CreateDateColumn()
-    createdAt: Date
+    createdAt: Date;
 
     @UpdateDateColumn()
-    updatedAt: Date
+    updatedAt: Date;
 }
